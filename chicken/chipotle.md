@@ -1,6 +1,8 @@
 Chipotle Chicken
 ===
 
+Original recipe from: [Brown-eyed Baker](https://www.browneyedbaker.com/chipotle-chicken-recipe/)
+
 ### Ingredients
 
 This makes a large batch of the marinade. Use as much
